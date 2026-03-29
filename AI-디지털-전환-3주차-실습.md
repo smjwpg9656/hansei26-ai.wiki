@@ -7,3 +7,8 @@ AI가 학습한 포켓몬 사진의 이미지의 RGB값을 토대로 분석하�
 
 # 실습2 [과일 종류 분류 AI 만들기]
 
+<img width="1208" height="869" alt="image" src="https://github.com/user-attachments/assets/d7931502-c72e-41d0-baf5-bdeb0e6fe88d" />  
+  
+<img width="1215" height="845" alt="image" src="https://github.com/user-attachments/assets/ea6841d3-1047-42c2-bfdf-e17bc4366ccf" />  
+
+
