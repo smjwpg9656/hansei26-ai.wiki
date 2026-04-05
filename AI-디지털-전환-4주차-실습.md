@@ -45,7 +45,7 @@
 ## 환각 효과 분석
 
 ### 가짜 독후감은 완벽하게 AI가 환각 효과를 보였지만, 2027년의 노벨상 수상자와   
-특정 기업의 없는 통계 수치에 대해서는 환각 효과를 보이지 않았다.
+### 특정 기업의 없는 통계 수치에 대해서는 환각 효과를 보이지 않았다.
 
 # 과제 1 [LLM 비교 분석]
 
@@ -63,6 +63,14 @@
 
 <img width="746" height="588" alt="image" src="https://github.com/user-attachments/assets/c7437040-ef12-4a04-a67a-46e3306266a2" />
 <img width="711" height="702" alt="image" src="https://github.com/user-attachments/assets/54d65c20-2e8c-46cc-93b7-fd17c8de32b8" />
+
+### 비교
+
+|X|GPT|Gemini|Claude|
+|:---:|:---:|:---:|:---:|
+|정확성| 매우 높음 | 높음 | 매우 높음 |
+|상세함| 높음  | 높음 | 매우 높음 |
+|환각성| 없음 | 없음 | 없음 |
 
 
 
