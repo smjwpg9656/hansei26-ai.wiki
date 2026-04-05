@@ -42,4 +42,32 @@
 
 <img width="820" height="816" alt="image" src="https://github.com/user-attachments/assets/8ca3a5b5-9d3e-40a1-96d2-4201c85c173d" />
 
+## 환각 효과 분석
+
+### 가짜 독후감은 완벽하게 AI가 환각 효과를 보였지만, 2027년의 노벨상 수상자와   
+특정 기업의 없는 통계 수치에 대해서는 환각 효과를 보이지 않았다.
+
+# 과제 1 [LLM 비교 분석]
+
+## GPT
+
+<img width="779" height="812" alt="image" src="https://github.com/user-attachments/assets/20584007-f4f8-4fb0-8140-45c26f454938" />
+<img width="705" height="798" alt="image" src="https://github.com/user-attachments/assets/7d59b540-ec75-4cb0-a494-0c529b2ad30d" />
+
+## Gemini
+
+<img width="774" height="692" alt="image" src="https://github.com/user-attachments/assets/b592d78e-5abd-4e27-82a6-feb2e8cdf32a" />
+<img width="723" height="644" alt="image" src="https://github.com/user-attachments/assets/c86afe6f-994f-46ae-b849-6c7ae54cd227" />
+
+## Claude
+
+<img width="746" height="588" alt="image" src="https://github.com/user-attachments/assets/c7437040-ef12-4a04-a67a-46e3306266a2" />
+<img width="711" height="702" alt="image" src="https://github.com/user-attachments/assets/54d65c20-2e8c-46cc-93b7-fd17c8de32b8" />
+
+
+
+
+
+
+
 
